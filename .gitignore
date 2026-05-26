@@ -1,0 +1,25 @@
+# Ignore virtual environment
+venv/
+.venv/
+env/
+
+# Ignore sensitive configuration files (never commit API keys!)
+.env
+
+# Ignore SQLite databases
+*.db
+*.db-journal
+*.db-wal
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Ignore IDE settings and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
